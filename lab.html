@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 практика
+  </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: system-ui, sans-serif;
+    }
+    .demo-area { background: transparent; }
+    .demo-section { margin: 18px 0; }
+    .demo-box {
+      background: #e9e6f2;
+      color: #222;
+      border: 1px solid #cfc9dd;
+      border-radius: 2px;
+      padding: 8px 10px;
+      font-size: 12px;
+      line-height: 1.2;
+    }
+
+    .blocks-wrap {
+      background: #fff;
+      color: #111;
+      border: 2px solid #111;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .blocks-head {
+      padding: 6px 10px;
+      font-weight: 800;
+      border-bottom: 2px solid #111;
+    }
+    .stripe { height: 18px; display: flex; align-items: center; font-size: 11px; padding: 0 8px; }
+    .stripe + .stripe { border-top: 2px solid rgba(0,0,0,0.22); }
+
+    .vh-row { background: #fff; border: 2px solid #111; border-radius: 2px; min-height: 170px; padding: 12px; color: #111; }
+    .vh-box { font-size: 12px; padding: 10px 12px; }
+
+    .task5-row { background: #fff; border-radius: 2px; padding: 12px; }
+    .task5-box { padding: 10px 12px; color: #111; font-size: 12px; border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <div class="container-fluid py-3 demo-area">
+    <div class="demo-section">
+      <div class="row g-2">
+        <div class="col-4"><div class="demo-box">One of three columns</div></div>
+        <div class="col-4"><div class="demo-box">One of three columns</div></div>
+        <div class="col-4"><div class="demo-box">One of three columns</div></div>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="container-fluid px-0">
+        <h1 class="m-0" style="color:#000000;">Привет мир</h1>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="blocks-wrap">
+        <div class="blocks-head">Различные блоки</div>
+
+        <div class="row g-0">
+          <div class="col-4">
+            <div class="stripe" style="background:#e98f95;">Первый</div>
+          </div>
+          <div class="col-8">
+            <div class="stripe" style="background:#8ec5ff; justify-content:center;">Второй</div>
+          </div>
+        </div>
+
+        <div class="row g-0">
+          <div class="col-2">
+            <div class="stripe" style="background:#e98f95;">Первый</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#8ec5ff; justify-content:center;">Второй</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#69d1a9; justify-content:center;">Третий</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#e6d28a; justify-content:center;">Четвертый</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#69d1a9; justify-content:center;">Пятый</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#d4d9df; justify-content:center;">Шестой</div>
+          </div>
+        </div>
+
+        <div class="row g-0">
+          <div class="col-2">
+            <div class="stripe" style="background:#e98f95;">Первый</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#8ec5ff; justify-content:center;">Второй</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#69d1a9; justify-content:center;">Третий</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#e98f95; justify-content:center;">Первый</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#8ec5ff; justify-content:center;">Второй</div>
+          </div>
+          <div class="col-2">
+            <div class="stripe" style="background:#69d1a9; justify-content:center;">Третий</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="vh-row d-flex justify-content-between">
+        <div class="vh-box align-self-start" style="background:#e08e92; width: 36%;">
+          Крутой блок, верно?
+        </div>
+        <div class="vh-box align-self-center" style="background:#e6d28a; width: 36%;">
+          Но посмотрите на этот
+        </div>
+        <div class="vh-box align-self-end" style="background:#7fd6d2; width: 36%;">
+          Хотя чего там, этот самый крутой
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="container-fluid px-0">
+        <div class="task5-row w-100 d-flex justify-content-between">
+          <div class="task5-box" style="background:#7fd6d2; width: 42%;">Блок слева</div>
+          <div class="task5-box" style="background:#b58bd8; width: 42%;">Блок с отступом справа</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
